@@ -1,5 +1,5 @@
 server:
-  port: 8082
+  port: 8087
 spring:
   application:
     name: cart-service
@@ -10,7 +10,9 @@ spring:
     driver-class-name: com.mysql.cj.jdbc.Driver
     username: root
     password: ${hm.db.pw}
-
+  cloud:
+    nacos:
+      server-addr: 192.168.186.131:8848 # nacos地址
 mybatis-plus:
   configuration:
     default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
@@ -40,3 +42,6 @@ knife4j:
         api-rule: package
         api-rule-resources:
           - com.hmall.cart.controller
+feign:
+  okhttp:
+    enabled: true # 开启OKHttp功能

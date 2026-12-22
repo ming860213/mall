@@ -35,3 +35,20 @@
 16:22:18:130  INFO 23388 --- [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
 16:22:18:131  INFO 23388 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 16:22:18:131  INFO 23388 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+20:05:26:918  INFO 36120 --- [main] com.hmall.pay.PayApplication             : Starting PayApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 36120 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\pay-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
+20:05:26:919 DEBUG 36120 --- [main] com.hmall.pay.PayApplication             : Running with Spring Boot v2.7.12, Spring v5.3.27
+20:05:26:919  INFO 36120 --- [main] com.hmall.pay.PayApplication             : The following 1 profile is active: "local"
+20:05:27:458  INFO 36120 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+20:05:27:460  INFO 36120 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+20:05:27:480  INFO 36120 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+20:05:27:910  INFO 36120 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8088 (http)
+20:05:27:921  INFO 36120 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+20:05:27:923  INFO 36120 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+20:05:28:033  INFO 36120 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+20:05:28:033  INFO 36120 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1082 ms
+20:05:28:540  INFO 36120 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+20:05:28:963  INFO 36120 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8088 (http) with context path ''
+20:05:28:963  INFO 36120 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+20:05:28:964  INFO 36120 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+20:05:28:978  INFO 36120 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+20:05:29:040  INFO 36120 --- [main] com.hmall.pay.PayApplication             : Started PayApplication in 2.413 seconds (JVM running for 2.903)

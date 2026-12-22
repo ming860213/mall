@@ -2,7 +2,7 @@ server:
   port: 8082
 spring:
   application:
-    name: item-service
+    name: cart-service
   profiles:
     active: dev
   datasource:
@@ -39,4 +39,4 @@ knife4j:
         group-name: default
         api-rule: package
         api-rule-resources:
-          - com.hmall.item.controller
+          - com.hmall.cart.controller

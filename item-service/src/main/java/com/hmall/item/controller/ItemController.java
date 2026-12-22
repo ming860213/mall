@@ -4,7 +4,7 @@ package com.hmall.item.controller;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.hmall.common.domain.PageDTO;
 import com.hmall.common.domain.PageQuery;
-import com.hmall.common.utils.BeanUtils;
+import com.hmall.common.utils.utils.BeanUtils;
 import com.hmall.item.domain.dto.ItemDTO;
 import com.hmall.item.domain.dto.OrderDetailDTO;
 import com.hmall.item.domain.po.Item;
@@ -12,7 +12,6 @@ import com.hmall.item.service.IItemService;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -23,7 +22,6 @@ import java.util.List;
 @RequiredArgsConstructor
 public class ItemController {
 
-    @Qualifier("IItemService")
     private final IItemService itemService;
 
     @ApiOperation("分页查询商品")

@@ -2,9 +2,9 @@ package com.hmall.controller;
 
 
 import com.hmall.common.exception.BadRequestException;
-import com.hmall.common.utils.BeanUtils;
-import com.hmall.common.utils.CollUtils;
-import com.hmall.common.utils.UserContext;
+import com.hmall.common.utils.utils.BeanUtils;
+import com.hmall.common.utils.utils.CollUtils;
+import com.hmall.common.utils.utils.UserContext;
 import com.hmall.domain.dto.AddressDTO;
 import com.hmall.domain.po.Address;
 import com.hmall.service.IAddressService;

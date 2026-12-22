@@ -1,6 +1,6 @@
 package com.hmall.controller;
 
-import com.hmall.common.utils.BeanUtils;
+import com.hmall.common.utils.utils.BeanUtils;
 import com.hmall.domain.dto.OrderFormDTO;
 import com.hmall.domain.vo.OrderVO;
 import com.hmall.service.IOrderService;

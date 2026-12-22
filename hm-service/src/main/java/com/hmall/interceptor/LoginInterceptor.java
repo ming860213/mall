@@ -1,6 +1,6 @@
 package com.hmall.interceptor;
 
-import com.hmall.common.utils.UserContext;
+import com.hmall.common.utils.utils.UserContext;
 import com.hmall.utils.JwtTool;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.servlet.HandlerInterceptor;

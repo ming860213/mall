@@ -28,3 +28,5 @@
 20:35:41:733 DEBUG 36812 --- [http-nio-8088-exec-4] c.h.p.mapper.PayOrderMapper.selectList   : ==>  Preparing: SELECT id,biz_order_no,pay_order_no,biz_user_id,pay_channel_code,amount,pay_type,status,expand_json,result_code,result_msg,pay_success_time,pay_over_time,qr_code_url,create_time,update_time,creater,updater,is_delete FROM pay_order
 20:35:41:753 DEBUG 36812 --- [http-nio-8088-exec-4] c.h.p.mapper.PayOrderMapper.selectList   : ==> Parameters: 
 20:35:41:843 DEBUG 36812 --- [http-nio-8088-exec-4] c.h.p.mapper.PayOrderMapper.selectList   : <==      Total: 2
+20:36:10:496  INFO 36812 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+20:36:10:506  INFO 36812 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

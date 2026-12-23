@@ -13,6 +13,7 @@ spring:
   cloud:
     nacos:
       server-addr: 192.168.186.131:8848 # nacos地址
+
 mybatis-plus:
   configuration:
     default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
@@ -42,3 +43,6 @@ knife4j:
         api-rule: package
         api-rule-resources:
           - com.hmall.item.controller
+feign:
+  okhttp:
+    enabled: true # 开启OKHttp功能

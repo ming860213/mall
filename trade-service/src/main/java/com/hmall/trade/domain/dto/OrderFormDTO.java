@@ -14,5 +14,5 @@ public class OrderFormDTO {
     @ApiModelProperty("支付类型")
     private Integer paymentType;
     @ApiModelProperty("下单商品列表")
-    private List<OrderDetailDTO> details;
+    private List<com.hmall.api.dto.OrderDetailDTO> details;
 }

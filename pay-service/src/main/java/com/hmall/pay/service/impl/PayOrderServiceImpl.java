@@ -3,6 +3,8 @@ package com.hmall.pay.service.impl;
 import com.baomidou.mybatisplus.core.toolkit.IdWorker;
 import com.baomidou.mybatisplus.core.toolkit.StringUtils;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.hmall.api.client.OrderClient;
+import com.hmall.api.client.UserClient;
 import com.hmall.common.exception.BizIllegalException;
 import com.hmall.common.utils.utils.BeanUtils;
 import com.hmall.common.utils.utils.UserContext;
@@ -33,7 +35,8 @@ public class PayOrderServiceImpl extends ServiceImpl<PayOrderMapper, PayOrder> i
 //    private final IUserService userService;
 //
 //    private final IOrderService orderService;
-
+      private final UserClient userClient;
+      private final OrderClient orderClient;
     @Override
     public String applyPayOrder(PayApplyDTO applyDTO) {
         // 1.幂等性校验
@@ -52,20 +55,20 @@ public class PayOrderServiceImpl extends ServiceImpl<PayOrderMapper, PayOrder> i
             // 订单不是未支付，状态异常
             throw new BizIllegalException("交易已支付或关闭！");
         }
-        //TODO
-//        // 3.尝试扣减余额
-//        userService.deductMoney(payOrderFormDTO.getPw(), po.getAmount());
-//        // 4.修改支付单状态
-//        boolean success = markPayOrderSuccess(payOrderFormDTO.getId(), LocalDateTime.now());
-//        if (!success) {
-//            throw new BizIllegalException("交易已支付或关闭！");
-//        }
-//        // 5.修改订单状态
-//        Order order = new Order();
-//        order.setId(po.getBizOrderNo());
-//        order.setStatus(2);
-//        order.setPayTime(LocalDateTime.now());
-//        orderService.updateById(order);
+        // 3.尝试扣减余额
+        userClient.deductMoney(payOrderFormDTO.getPw(), po.getAmount());
+        // 4.修改支付单状态
+        boolean success = markPayOrderSuccess(payOrderFormDTO.getId(), LocalDateTime.now());
+        if (!success) {
+            throw new BizIllegalException("交易已支付或关闭！");
+        }
+        // 5.修改订单状态
+        orderClient.
+        Order order = new Order();
+        order.setId(po.getBizOrderNo());
+        order.setStatus(2);
+        order.setPayTime(LocalDateTime.now());
+        orderService.updateById(order);
     }
 
     public boolean markPayOrderSuccess(Long id, LocalDateTime successTime) {

@@ -734,3 +734,23 @@ Caused by: java.net.UnknownHostException: mysql
 19:53:31:344 DEBUG 29116 --- [http-nio-8090-exec-2] c.h.user.mapper.UserMapper.selectList    : <==      Total: 1
 19:53:39:150  INFO 29116 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
 19:53:39:156  INFO 29116 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+20:35:03:243  INFO 21336 --- [main] com.hmall.user.UserApplication           : Starting UserApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 21336 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\user-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
+20:35:03:245 DEBUG 21336 --- [main] com.hmall.user.UserApplication           : Running with Spring Boot v2.7.12, Spring v5.3.27
+20:35:03:245  INFO 21336 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+20:35:04:104  INFO 21336 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+20:35:04:108  INFO 21336 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+20:35:04:133  INFO 21336 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+20:35:04:373  INFO 21336 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=714c26ee-cea8-385f-878f-1568ec164108
+20:35:04:863  INFO 21336 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8090 (http)
+20:35:04:873  INFO 21336 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+20:35:04:873  INFO 21336 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+20:35:05:039  INFO 21336 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+20:35:05:039  INFO 21336 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1745 ms
+20:35:06:303  INFO 21336 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+20:35:08:101  INFO 21336 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:35:08:463  INFO 21336 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8090 (http) with context path ''
+20:35:09:473  INFO 21336 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:35:09:473  INFO 21336 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+20:35:09:475  INFO 21336 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+20:35:09:491  INFO 21336 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+20:35:09:562  INFO 21336 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 7.743 seconds (JVM running for 8.407)

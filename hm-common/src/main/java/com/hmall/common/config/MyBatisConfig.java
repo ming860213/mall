@@ -1,4 +1,4 @@
-package com.hmall.common.config.config;
+package com.hmall.common.config;
 
 import com.baomidou.mybatisplus.annotation.DbType;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;

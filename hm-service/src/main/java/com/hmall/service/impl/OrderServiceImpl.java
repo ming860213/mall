@@ -2,7 +2,7 @@ package com.hmall.service.impl;
 
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.hmall.common.exception.BadRequestException;
-import com.hmall.common.utils.utils.UserContext;
+import com.hmall.common.utils.UserContext;
 import com.hmall.domain.dto.ItemDTO;
 import com.hmall.domain.dto.OrderDetailDTO;
 import com.hmall.domain.dto.OrderFormDTO;

@@ -1,4 +1,4 @@
-package com.hmall.common.utils.utils;
+package com.hmall.common.utils;
 
 
 import cn.hutool.core.collection.CollUtil;

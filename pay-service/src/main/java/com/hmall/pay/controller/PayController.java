@@ -1,7 +1,7 @@
 package com.hmall.pay.controller;
 
 import com.hmall.common.exception.BizIllegalException;
-import com.hmall.common.utils.utils.BeanUtils;
+import com.hmall.common.utils.BeanUtils;
 import com.hmall.pay.domain.dto.PayApplyDTO;
 import com.hmall.pay.domain.dto.PayOrderFormDTO;
 import com.hmall.pay.domain.vo.PayOrderVO;

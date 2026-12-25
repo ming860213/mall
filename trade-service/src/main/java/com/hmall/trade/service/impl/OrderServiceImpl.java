@@ -5,7 +5,7 @@ import com.hmall.api.client.CartClient;
 import com.hmall.api.client.ItemClient;
 import com.hmall.api.dto.ItemDTO;
 import com.hmall.common.exception.BadRequestException;
-import com.hmall.common.utils.utils.UserContext;
+import com.hmall.common.utils.UserContext;
 import com.hmall.api.dto.OrderDetailDTO;
 import com.hmall.trade.domain.dto.OrderFormDTO;
 import com.hmall.trade.domain.po.Order;

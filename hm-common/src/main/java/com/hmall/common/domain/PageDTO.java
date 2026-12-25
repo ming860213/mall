@@ -2,9 +2,9 @@ package com.hmall.common.domain;
 
 
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.hmall.common.utils.utils.BeanUtils;
-import com.hmall.common.utils.utils.CollUtils;
-import com.hmall.common.utils.utils.Convert;
+import com.hmall.common.utils.BeanUtils;
+import com.hmall.common.utils.CollUtils;
+import com.hmall.common.utils.Convert;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

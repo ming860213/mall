@@ -49,10 +49,13 @@ public class AuthGlobalFilter implements GlobalFilter, Ordered {
             response.setStatusCode(HttpStatus.UNAUTHORIZED);
             return response.setComplete();
         }
+        String userInfo=userId.toString();
         //传递用户信息
+        ServerWebExchange swe = exchange.mutate()
+                .request(builder -> builder.header("user-info", userInfo))
+                .build();
 
-
-        return chain.filter(exchange);
+        return chain.filter(swe);
     }
 
     @Override

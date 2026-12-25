@@ -1,32 +1,204 @@
-20:34:44:679  INFO 36812 --- [main] com.hmall.pay.PayApplication             : Starting PayApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 36812 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\pay-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
-20:34:44:683 DEBUG 36812 --- [main] com.hmall.pay.PayApplication             : Running with Spring Boot v2.7.12, Spring v5.3.27
-20:34:44:683  INFO 36812 --- [main] com.hmall.pay.PayApplication             : The following 1 profile is active: "local"
-20:34:45:399  INFO 36812 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-20:34:45:402  INFO 36812 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-20:34:45:423  INFO 36812 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
-20:34:45:652  INFO 36812 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0292cff3-ad53-3e83-9456-6c58ab4783f9
-20:34:46:122  INFO 36812 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8088 (http)
-20:34:46:131  INFO 36812 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-20:34:46:132  INFO 36812 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
-20:34:46:257  INFO 36812 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-20:34:46:258  INFO 36812 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1536 ms
-20:34:46:407  INFO 36812 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'user-service' URL not provided. Will try picking an instance via load-balancing.
-20:34:46:445  INFO 36812 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'trade-service' URL not provided. Will try picking an instance via load-balancing.
-20:34:46:927  INFO 36812 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
-20:34:48:427  INFO 36812 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
-20:34:48:613  INFO 36812 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8088 (http) with context path ''
-20:34:49:619  INFO 36812 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
-20:34:49:619  INFO 36812 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
-20:34:49:621  INFO 36812 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
-20:34:49:639  INFO 36812 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
-20:34:49:710  INFO 36812 --- [main] com.hmall.pay.PayApplication             : Started PayApplication in 6.386 seconds (JVM running for 6.922)
-20:35:37:140  INFO 36812 --- [http-nio-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-20:35:37:140  INFO 36812 --- [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-20:35:37:140  INFO 36812 --- [http-nio-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
-20:35:41:487  INFO 36812 --- [http-nio-8088-exec-4] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-20:35:41:726  INFO 36812 --- [http-nio-8088-exec-4] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-20:35:41:733 DEBUG 36812 --- [http-nio-8088-exec-4] c.h.p.mapper.PayOrderMapper.selectList   : ==>  Preparing: SELECT id,biz_order_no,pay_order_no,biz_user_id,pay_channel_code,amount,pay_type,status,expand_json,result_code,result_msg,pay_success_time,pay_over_time,qr_code_url,create_time,update_time,creater,updater,is_delete FROM pay_order
-20:35:41:753 DEBUG 36812 --- [http-nio-8088-exec-4] c.h.p.mapper.PayOrderMapper.selectList   : ==> Parameters: 
-20:35:41:843 DEBUG 36812 --- [http-nio-8088-exec-4] c.h.p.mapper.PayOrderMapper.selectList   : <==      Total: 2
-20:36:10:496  INFO 36812 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-20:36:10:506  INFO 36812 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+14:07:03:863  INFO 15984 --- [main] com.hmall.pay.PayApplication             : Starting PayApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 15984 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\pay-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
+14:07:03:870 DEBUG 15984 --- [main] com.hmall.pay.PayApplication             : Running with Spring Boot v2.7.12, Spring v5.3.27
+14:07:03:870  INFO 15984 --- [main] com.hmall.pay.PayApplication             : The following 1 profile is active: "local"
+14:07:04:726  INFO 15984 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+14:07:04:729  INFO 15984 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+14:07:04:746  INFO 15984 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+14:07:04:921  INFO 15984 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0292cff3-ad53-3e83-9456-6c58ab4783f9
+14:07:05:252  INFO 15984 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8088 (http)
+14:07:05:259  INFO 15984 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:07:05:260  INFO 15984 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:07:05:368  INFO 15984 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:07:05:369  INFO 15984 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1439 ms
+14:07:05:520  INFO 15984 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'user-service' URL not provided. Will try picking an instance via load-balancing.
+14:07:05:565  INFO 15984 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'trade-service' URL not provided. Will try picking an instance via load-balancing.
+14:07:06:129  INFO 15984 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:07:07:508  INFO 15984 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:07:07:703  INFO 15984 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8088 (http) with context path ''
+14:07:08:709  INFO 15984 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:07:08:709  INFO 15984 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:07:08:712  INFO 15984 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:07:08:739  INFO 15984 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:07:08:834  INFO 15984 --- [main] com.hmall.pay.PayApplication             : Started PayApplication in 6.434 seconds (JVM running for 7.052)
+14:18:55:557  INFO 17512 --- [main] com.hmall.pay.PayApplication             : Starting PayApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 17512 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\pay-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
+14:18:55:559 DEBUG 17512 --- [main] com.hmall.pay.PayApplication             : Running with Spring Boot v2.7.12, Spring v5.3.27
+14:18:55:560  INFO 17512 --- [main] com.hmall.pay.PayApplication             : The following 1 profile is active: "local"
+14:18:56:232  INFO 17512 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+14:18:56:235  INFO 17512 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+14:18:56:253  INFO 17512 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+14:18:56:434  INFO 17512 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0292cff3-ad53-3e83-9456-6c58ab4783f9
+14:18:56:877  INFO 17512 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8088 (http)
+14:18:56:889  INFO 17512 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:18:56:889  INFO 17512 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:18:57:076  INFO 17512 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:18:57:078  INFO 17512 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1477 ms
+14:18:57:331  INFO 17512 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'user-service' URL not provided. Will try picking an instance via load-balancing.
+14:18:57:387  INFO 17512 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'trade-service' URL not provided. Will try picking an instance via load-balancing.
+14:18:57:893  INFO 17512 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:18:59:304  INFO 17512 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:18:59:466  INFO 17512 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8088 (http) with context path ''
+14:19:00:472  INFO 17512 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:19:00:472  INFO 17512 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:19:00:474  INFO 17512 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:19:00:488  INFO 17512 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:19:00:565  INFO 17512 --- [main] com.hmall.pay.PayApplication             : Started PayApplication in 6.326 seconds (JVM running for 6.829)
+14:19:17:840  INFO 19796 --- [main] com.hmall.pay.PayApplication             : Starting PayApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 19796 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\pay-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
+14:19:17:841 DEBUG 19796 --- [main] com.hmall.pay.PayApplication             : Running with Spring Boot v2.7.12, Spring v5.3.27
+14:19:17:842  INFO 19796 --- [main] com.hmall.pay.PayApplication             : The following 1 profile is active: "local"
+14:19:18:424  INFO 19796 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+14:19:18:426  INFO 19796 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+14:19:18:443  INFO 19796 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+14:19:18:597  INFO 19796 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0292cff3-ad53-3e83-9456-6c58ab4783f9
+14:19:18:921  INFO 19796 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8088 (http)
+14:19:18:928  INFO 19796 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:19:18:928  INFO 19796 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:19:19:049  INFO 19796 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:19:19:050  INFO 19796 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1179 ms
+14:19:19:201  INFO 19796 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'user-service' URL not provided. Will try picking an instance via load-balancing.
+14:19:19:240  INFO 19796 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'trade-service' URL not provided. Will try picking an instance via load-balancing.
+14:19:19:673  INFO 19796 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:19:21:059  INFO 19796 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:19:21:331  INFO 19796 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8088 (http) with context path ''
+14:19:22:336  INFO 19796 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:19:22:336  INFO 19796 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:19:22:338  INFO 19796 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:19:22:352  INFO 19796 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:19:22:411  INFO 19796 --- [main] com.hmall.pay.PayApplication             : Started PayApplication in 5.877 seconds (JVM running for 6.421)
+14:20:34:691  INFO 5944 --- [main] com.hmall.pay.PayApplication             : Starting PayApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 5944 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\pay-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
+14:20:34:693 DEBUG 5944 --- [main] com.hmall.pay.PayApplication             : Running with Spring Boot v2.7.12, Spring v5.3.27
+14:20:34:693  INFO 5944 --- [main] com.hmall.pay.PayApplication             : The following 1 profile is active: "local"
+14:20:35:345  INFO 5944 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+14:20:35:347  INFO 5944 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+14:20:35:365  INFO 5944 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
+14:20:35:536  INFO 5944 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2b3f46e2-2779-3dfa-8f53-5ea14adaf4e2
+14:20:35:896  INFO 5944 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8088 (http)
+14:20:35:904  INFO 5944 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+14:20:35:905  INFO 5944 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+14:20:36:040  INFO 5944 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+14:20:36:040  INFO 5944 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1307 ms
+14:20:36:195  INFO 5944 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'user-service' URL not provided. Will try picking an instance via load-balancing.
+14:20:36:234  INFO 5944 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'trade-service' URL not provided. Will try picking an instance via load-balancing.
+14:20:37:683  INFO 5944 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:20:37:701  INFO 5944 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+14:20:39:066  INFO 5944 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:20:39:271  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 2810f6e6-d416-43e4-8298-86689f6d5487
+14:20:39:321  INFO 5944 --- [main] org.reflections.Reflections              : Reflections took 22 ms to scan 1 urls, producing 3 keys and 6 values 
+14:20:39:340  INFO 5944 --- [main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 4 keys and 9 values 
+14:20:39:348  INFO 5944 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 3 keys and 10 values 
+14:20:39:350  WARN 5944 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+14:20:39:354  INFO 5944 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 1 keys and 5 values 
+14:20:39:363  INFO 5944 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 1 keys and 7 values 
+14:20:39:370  INFO 5944 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 2 keys and 8 values 
+14:20:39:373  WARN 5944 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+14:20:39:373  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] RpcClient init label, labels = {module=naming, source=sdk}
+14:20:39:375  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+14:20:39:375  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+14:20:39:375  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+14:20:39:378  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Try to connect to server on start up, server: {serverIp = '192.168.186.131', server main port = 8848}
+14:20:40:148  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Success to connect to server [192.168.186.131:8848] on start up, connectionId = 1798093237429_192.168.186.1_64841
+14:20:40:148  INFO 5944 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Notify connected event to listeners.
+14:20:40:149  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+14:20:40:149  INFO 5944 --- [main] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda/0x0000021001730900
+14:20:40:193  INFO 5944 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8088 (http) with context path ''
+14:20:40:203  INFO 5944 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP pay-service 192.168.186.1:8088 register finished
+14:20:40:686  INFO 5944 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Receive server push request, request = NotifySubscriberRequest, requestId = 12
+14:20:40:690  INFO 5944 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [2810f6e6-d416-43e4-8298-86689f6d5487] Ack server push request, request = NotifySubscriberRequest, requestId = 12
+14:20:41:207  INFO 5944 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+14:20:41:208  INFO 5944 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+14:20:41:209  INFO 5944 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+14:20:41:227  INFO 5944 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+14:20:41:276  INFO 5944 --- [main] com.hmall.pay.PayApplication             : Started PayApplication in 8.002 seconds (JVM running for 8.472)
+14:30:11:650  WARN 5944 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+14:30:11:651  WARN 5944 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+14:30:11:654  WARN 5944 --- [Thread-4] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+14:30:11:656  WARN 5944 --- [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+14:30:11:744  INFO 5944 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+14:30:11:748  INFO 5944 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+14:30:12:053  INFO 5944 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+14:30:12:053  INFO 5944 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@627a890f[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+14:30:12:053  INFO 5944 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1798093237429_192.168.186.1_64841
+14:30:12:054  INFO 5944 --- [nacos-grpc-client-executor-131] c.a.n.c.remote.client.grpc.GrpcClient    : [1798093237429_192.168.186.1_64841]Ignore complete event,isRunning:false,isAbandon=false
+14:30:12:058  INFO 5944 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@7c0035dd[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 132]
+15:37:47:252  INFO 42424 --- [main] com.hmall.pay.PayApplication             : Starting PayApplication using Java 24.0.2 on LAPTOP-3PMBE9GR with PID 42424 (C:\Users\Lenovo\Desktop\heimashangcheng\hmall\pay-service\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\heimashangcheng\hmall)
+15:37:47:255 DEBUG 42424 --- [main] com.hmall.pay.PayApplication             : Running with Spring Boot v2.7.12, Spring v5.3.27
+15:37:47:255  INFO 42424 --- [main] com.hmall.pay.PayApplication             : The following 1 profile is active: "local"
+15:37:48:085  INFO 42424 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+15:37:48:087  INFO 42424 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+15:37:48:108  INFO 42424 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+15:37:48:293  INFO 42424 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2b3f46e2-2779-3dfa-8f53-5ea14adaf4e2
+15:37:48:614  INFO 42424 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8088 (http)
+15:37:48:620  INFO 42424 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+15:37:48:620  INFO 42424 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+15:37:48:751  INFO 42424 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+15:37:48:751  INFO 42424 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1452 ms
+15:37:48:874  INFO 42424 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'user-service' URL not provided. Will try picking an instance via load-balancing.
+15:37:48:913  INFO 42424 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'trade-service' URL not provided. Will try picking an instance via load-balancing.
+15:37:50:344  INFO 42424 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:50:363  INFO 42424 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+15:37:51:729  INFO 42424 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+15:37:51:874  WARN 42424 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'nacosWatch'; nested exception is java.lang.RuntimeException: ErrCode:-400, ErrMsg:Shutdown in progress
+15:37:51:887 ERROR 42424 --- [main] c.a.cloud.nacos.discovery.NacosWatch     : namingService unsubscribe failed, properties:NacosDiscoveryProperties{serverAddr='192.168.186.131:8848', username='', password='', endpoint='', namespace='', watchDelay=30000, logName='', service='pay-service', weight=1.0, clusterName='DEFAULT', group='DEFAULT_GROUP', namingLoadCacheAtStart='false', metadata={preserved.register.source=SPRING_CLOUD}, registerEnabled=true, ip='192.168.186.1', networkInterface='', port=-1, secure=false, accessKey='', secretKey='', heartBeatInterval=null, heartBeatTimeout=null, ipDeleteTimeout=null, instanceEnabled=true, ephemeral=true, failureToleranceEnabled=false}, ipDeleteTimeout=null, failFast=true}
+
+java.lang.RuntimeException: ErrCode:-400, ErrMsg:Exception java.lang.IllegalStateException: Shutdown in progress [in thread "main"]
+	at com.alibaba.cloud.nacos.NacosServiceManager.createNewNamingService(NacosServiceManager.java:102) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at com.alibaba.cloud.nacos.NacosServiceManager.buildNamingService(NacosServiceManager.java:90) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at com.alibaba.cloud.nacos.NacosServiceManager.getNamingService(NacosServiceManager.java:46) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at com.alibaba.cloud.nacos.discovery.NacosWatch.stop(NacosWatch.java:173) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at com.alibaba.cloud.nacos.discovery.NacosWatch.destroy(NacosWatch.java:204) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:213) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:587) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:559) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1163) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:520) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1156) ~[spring-beans-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1108) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:596) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) ~[spring-boot-2.7.12.jar:2.7.12]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) ~[spring-boot-2.7.12.jar:2.7.12]
+	at com.hmall.pay.PayApplication.main(PayApplication.java:13) ~[classes/:na]
+Caused by: com.alibaba.nacos.api.exception.NacosException: java.lang.reflect.InvocationTargetException
+	at com.alibaba.nacos.api.naming.NamingFactory.createNamingService(NamingFactory.java:61) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.api.NacosFactory.createNamingService(NacosFactory.java:77) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.cloud.nacos.NacosServiceManager.createNewNamingService(NacosServiceManager.java:99) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	... 19 common frames omitted
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:74) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483) ~[na:na]
+	at com.alibaba.nacos.api.naming.NamingFactory.createNamingService(NamingFactory.java:59) ~[nacos-client-2.0.4.jar:na]
+	... 21 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: Could not initialize class com.alibaba.nacos.common.notify.NotifyCenter
+	at com.alibaba.nacos.client.naming.NacosNamingService.init(NacosNamingService.java:92) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.<init>(NacosNamingService.java:81) ~[nacos-client-2.0.4.jar:na]
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	... 24 common frames omitted
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalStateException: Shutdown in progress [in thread "main"]
+	at java.base/java.lang.ApplicationShutdownHooks.add(ApplicationShutdownHooks.java:67) ~[na:na]
+	at java.base/java.lang.Runtime.addShutdownHook(Runtime.java:230) ~[na:na]
+	at com.alibaba.nacos.common.utils.ThreadUtils.addShutdownHook(ThreadUtils.java:150) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.common.notify.NotifyCenter.<clinit>(NotifyCenter.java:108) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.init(NacosNamingService.java:92) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.client.naming.NacosNamingService.<init>(NacosNamingService.java:81) ~[nacos-client-2.0.4.jar:na]
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483) ~[na:na]
+	at com.alibaba.nacos.api.naming.NamingFactory.createNamingService(NamingFactory.java:59) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.nacos.api.NacosFactory.createNamingService(NacosFactory.java:77) ~[nacos-client-2.0.4.jar:na]
+	at com.alibaba.cloud.nacos.NacosServiceManager.createNewNamingService(NacosServiceManager.java:99) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at com.alibaba.cloud.nacos.NacosServiceManager.buildNamingService(NacosServiceManager.java:90) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at com.alibaba.cloud.nacos.NacosServiceManager.getNamingService(NacosServiceManager.java:46) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at com.alibaba.cloud.nacos.discovery.NacosWatch.start(NacosWatch.java:130) ~[spring-cloud-starter-alibaba-nacos-discovery-2021.0.4.0.jar:2021.0.4.0]
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:178) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:54) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:356) ~[spring-context-5.3.27.jar:5.3.27]
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75) ~[na:na]
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:155) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:123) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:937) ~[spring-context-5.3.27.jar:5.3.27]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:586) ~[spring-context-5.3.27.jar:5.3.27]
+	... 7 common frames omitted
+

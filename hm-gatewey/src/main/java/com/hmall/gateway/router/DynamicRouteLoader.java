@@ -66,7 +66,7 @@ public class DynamicRouteLoader  {
             //订阅消息并更新路由表
             routeDefinitionWriter.save(Mono.just(routeDefinition)).subscribe();
             //保存id，便于下一次更新时删除
-            routeIds.add(routeDefinition.getId());
+
         }
     }
 }

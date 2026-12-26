@@ -87,6 +87,10 @@
             <version>${org.projectlombok.version}</version>
         </dependency>
         <!--单元测试-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+        </dependency>
     </dependencies>
 
     <build>
